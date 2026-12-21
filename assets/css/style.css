@@ -11,3 +11,9 @@
 #period-list .period-card{min-height:126px}
 .inline-button{display:inline-flex;align-items:center;justify-content:center;margin-top:16px;padding:10px 15px;background:var(--navy);color:#fff;text-decoration:none;border-radius:5px;font-size:13px;font-weight:700}
 .inline-button:hover{background:var(--navy2)}
+
+.benefit-card-top{width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.rule-status{display:inline-block;flex:0 0 11px;width:11px;height:11px;border-radius:50%;animation:status-breathe 2.4s ease-in-out infinite}
+.rule-status.green{background:#269653;box-shadow:0 0 0 3px #26965320}.rule-status.yellow{background:#e3ae27;box-shadow:0 0 0 3px #e3ae2720}.rule-status.red{background:#cf4545;box-shadow:0 0 0 3px #cf454520}
+@keyframes status-breathe{0%,100%{transform:scale(.88);opacity:.78}50%{transform:scale(1.16);opacity:1}}
+.status-legend{display:flex;flex-wrap:wrap;gap:15px;margin:0 0 16px;padding:10px 13px;background:#f8fafb;border:1px solid var(--line);border-radius:5px}.status-legend span{display:inline-flex;align-items:center;gap:7px;font-size:11px;color:var(--muted)}.status-legend .rule-status{width:9px;height:9px;flex-basis:9px}
