@@ -75,9 +75,47 @@
       "id": "auxilio-doenca",
       "codigo": "2.3.5",
       "nome": "Auxílio-Doença",
-      "status": "remissão no manual",
-      "periodos": [],
-      "nota": "O índice remete ao item 2.3.6. Conferir o texto integral e preservar a remissão."
+      "status": "regras cadastradas por remissão ao item 2.3.6",
+      "periodos": [
+        {
+          "inicio": "05/09/1960",
+          "fim": "10/06/1973",
+          "pagina_manual": "91–92",
+          "ficha_status": "cadastrada"
+        },
+        {
+          "inicio": "11/06/1973",
+          "fim": "05/10/1988",
+          "pagina_manual": "92–94",
+          "ficha_status": "cadastrada"
+        },
+        {
+          "inicio": "06/10/1988",
+          "fim": "28/04/1995",
+          "pagina_manual": "94–95",
+          "ficha_status": "cadastrada"
+        },
+        {
+          "inicio": "29/04/1995",
+          "fim": "28/11/1999",
+          "pagina_manual": "95–96",
+          "ficha_status": "cadastrada"
+        },
+        {
+          "inicio": "29/11/1999",
+          "fim": "13/11/2019",
+          "pagina_manual": "96–97",
+          "ficha_status": "cadastrada"
+        },
+        {
+          "inicio": "14/11/2019",
+          "fim": "open",
+          "pagina_manual": "97–98",
+          "ficha_status": "cadastrada"
+        }
+      ],
+      "nota": "O item 2.3.5 remete expressamente ao item 2.3.6. Os critérios dos seis períodos foram transcritos da seção Auxílio por Incapacidade Temporária.",
+      "ficha_arquivo": "data/regras/2.3.5-auxilio-doenca.md"
     },
     {
       "id": "auxilio-incapacidade-temporaria",
