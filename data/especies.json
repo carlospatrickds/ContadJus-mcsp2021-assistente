@@ -369,57 +369,58 @@
       "id": "aposentadoria-tempo-contribuicao",
       "codigo": "2.3.14",
       "nome": "Aposentadoria por Tempo de Contribuição",
-      "status": "períodos identificados no índice",
+      "status": "regras cadastradas; aguardam conferência técnica",
       "periodos": [
         {
           "inicio": "05/09/1960",
           "fim": "28/07/1969",
-          "pagina_manual": 123,
-          "ficha_status": "pendente"
+          "pagina_manual": "123–124",
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "29/07/1969",
           "fim": "10/06/1973",
-          "pagina_manual": 124,
-          "ficha_status": "pendente"
+          "pagina_manual": "124–125",
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "11/06/1973",
           "fim": "30/06/1975",
-          "pagina_manual": 125,
-          "ficha_status": "pendente"
+          "pagina_manual": "125–126",
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "01/07/1975",
           "fim": "05/10/1988",
-          "pagina_manual": 127,
-          "ficha_status": "pendente"
+          "pagina_manual": "127–128",
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "06/10/1988",
           "fim": "16/12/1998",
-          "pagina_manual": 128,
-          "ficha_status": "pendente"
+          "pagina_manual": "128–129",
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "17/12/1998",
           "fim": "28/11/1999",
-          "pagina_manual": 129,
-          "ficha_status": "pendente"
+          "pagina_manual": "130–131",
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "29/11/1999",
           "fim": "13/11/2019",
-          "pagina_manual": 131,
-          "ficha_status": "pendente"
+          "pagina_manual": "131–133",
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "14/11/2019",
           "fim": "open",
-          "pagina_manual": 134,
-          "ficha_status": "pendente"
+          "pagina_manual": "134–135",
+          "ficha_status": "cadastrada"
         }
-      ]
+      ],
+      "ficha_arquivo": "data/regras/2.3.14-aposentadoria-tempo-contribuicao.md"
     },
     {
       "id": "aposentadoria-programada",
