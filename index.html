@@ -1,58 +1,8 @@
-<!doctype html>
-<html lang="pt-BR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Consulta técnica às regras previdenciárias do Manual de Procedimentos das Contadorias Judiciais da SJSP.">
-  <title>MCSP 2021 | Consulta Previdenciária</title>
-  <link rel="stylesheet" href="assets/css/style.css">
-</head>
-<body>
-  <header class="topbar">
-    <a class="brand" href="./" aria-label="MCSP 2021 início">
-      <span class="brand-mark">JF</span>
-      <span><strong>MCSP 2021</strong><small>Consulta Previdenciária</small></span>
-    </a>
-    <div class="top-note">Manual de Procedimentos · SJSP</div>
-  </header>
-  <main class="layout">
-    <section class="intro">
-      <div class="eyebrow">Seção VI · Cálculos Previdenciários</div>
-      <h1>Consulta de regras previdenciárias</h1>
-      <p>Localize a espécie de benefício e o período de aplicação conforme a Data de Início do Benefício (DIB).</p>
-      <div class="scope"><strong>Escopo documental:</strong> páginas 33 a 167 · módulos 2.1 a 2.4</div>
-    </section>
-
-    <section class="search-panel" aria-labelledby="search-title">
-      <div class="section-heading">
-        <div><span class="eyebrow">Consulta principal</span><h2 id="search-title">Identificar regra pela DIB</h2></div>
-        <span class="status-pill">Base em estruturação</span>
-      </div>
-      <div class="form-grid">
-        <label>Espécie do benefício
-          <select id="benefit-select"><option value="">Carregando espécies...</option></select>
-        </label>
-        <label>Data de início do benefício (DIB)
-          <input id="dib-input" type="date">
-        </label>
-        <button id="consult-button" class="primary-button" type="button">Consultar regras</button>
-      </div>
-      <div id="result" class="result" aria-live="polite">
-        <div class="empty-state"><span class="empty-icon">⌕</span><strong>Selecione a espécie e informe a DIB.</strong><span>O sistema identificará o período cadastrado no inventário.</span></div>
-      </div>
-    </section>
-
-    <section class="catalog-panel">
-      <div class="section-heading">
-        <div><span class="eyebrow">Inventário do módulo 2.3</span><h2>Espécies e tópicos cadastrados</h2></div>
-        <span id="count" class="count">—</span>
-      </div>
-      <div class="catalog-tools"><input id="filter-input" type="search" placeholder="Pesquisar espécie ou assunto..." aria-label="Pesquisar espécie"></div>
-      <div id="catalog" class="catalog"><p class="loading">Carregando inventário...</p></div>
-    </section>
-    <aside class="notice"><strong>Nota de confiabilidade</strong><p>O inventário identifica a organização do manual. As regras completas de cada período ainda serão extraídas e conferidas nas páginas originais. Um período sem ficha validada não deve ser utilizado para elaborar cálculos.</p></aside>
-  </main>
-  <footer>MCSP 2021 · Consulta técnica documental <span>Fonte primária: Manual de Procedimentos das Contadorias Judiciais da SJSP</span></footer>
-  <script src="assets/js/app.js"></script>
-</body>
-</html>
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Consulta técnica previdenciária baseada no Manual da Contadoria da SJSP."><title>MCSP 2021 | Consulta Previdenciária</title><link rel="stylesheet" href="assets/css/style.css"></head><body>
+<header class="topbar"><a class="brand" href="./"><span class="brand-mark">JF</span><span><strong>MCSP 2021</strong><small>Consulta Previdenciária</small></span></a><div class="top-note">Manual de Procedimentos · SJSP</div></header>
+<main class="layout"><section class="intro"><div class="eyebrow">Seção VI · Cálculos Previdenciários</div><h1>Consulta de regras previdenciárias</h1><p>Navegue pelos períodos históricos, selecione a espécie do benefício e consulte os critérios aplicáveis à DIB.</p><div class="scope"><strong>Escopo documental:</strong> páginas 33 a 167 · módulos 2.1 a 2.4</div></section>
+<section class="timeline-panel"><div class="section-heading"><div><span class="eyebrow">Etapa 1</span><h2>Selecione o período da DIB</h2></div><span class="status-pill">Linha do tempo histórica</span></div><p class="helper">Os intervalos são formados a partir dos marcos temporais cadastrados para as espécies. Clique em um período para visualizar os benefícios disponíveis.</p><div id="timeline" class="timeline"><p class="loading">Carregando períodos...</p></div></section>
+<section id="benefits-panel" class="catalog-panel hidden"><div class="section-heading"><div><span class="eyebrow">Etapa 2</span><h2 id="benefits-title">Benefícios disponíveis</h2></div><button id="back-timeline" class="text-button" type="button">‹ Alterar período</button></div><p id="benefits-subtitle" class="helper"></p><div id="period-benefits" class="catalog"></div></section>
+<section id="detail-panel" class="detail-panel hidden"><div class="section-heading"><div><span class="eyebrow">Etapa 3</span><h2 id="detail-title">Ficha técnica</h2></div><button id="back-benefits" class="text-button" type="button">‹ Voltar aos benefícios</button></div><div id="detail-content"></div></section>
+<section class="catalog-panel inventory-panel"><div class="section-heading"><div><span class="eyebrow">Inventário do módulo 2.3</span><h2>Espécies e tópicos cadastrados</h2></div><span id="count" class="count">—</span></div><div class="catalog-tools"><input id="filter-input" type="search" placeholder="Pesquisar espécie ou assunto..." aria-label="Pesquisar espécie"></div><div id="catalog" class="catalog"><p class="loading">Carregando inventário...</p></div></section>
+<aside class="notice"><strong>Nota de confiabilidade</strong><p>Os intervalos e benefícios são apresentados conforme o inventário do manual. Uma ficha técnica só deve ser utilizada após extração integral e validação. Tópicos sem período discriminado no índice exigem conferência do texto original.</p></aside></main><footer>MCSP 2021 · Consulta técnica documental <span>Fonte primária: Manual de Procedimentos das Contadorias Judiciais da SJSP</span></footer><script src="assets/js/app.js"></script></body></html>
