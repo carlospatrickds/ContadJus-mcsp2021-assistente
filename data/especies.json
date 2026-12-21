@@ -258,8 +258,10 @@
       "id": "aposentadoria-velhice",
       "codigo": "2.3.9",
       "nome": "Aposentadoria por Velhice",
-      "status": "tópico próprio; períodos a conferir",
-      "periodos": []
+      "status": "remissão cadastrada para o item 2.3.10",
+      "periodos": [],
+      "remissao_para": "aposentadoria-idade",
+      "ficha_arquivo": "data/regras/2.3.9-aposentadoria-velhice.md"
     },
     {
       "id": "aposentadoria-idade",
