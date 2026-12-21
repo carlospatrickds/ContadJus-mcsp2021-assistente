@@ -68,9 +68,11 @@
       "id": "auxilio-suplementar",
       "codigo": "2.3.4",
       "nome": "Auxílio Suplementar",
-      "status": "remissão no manual",
+      "status": "remissão cadastrada para o item 2.3.3",
       "periodos": [],
-      "nota": "O índice remete ao item 2.3.3. Conferir o texto integral e preservar a remissão."
+      "nota": "O manual, p. 90, determina expressamente: 'Vide item 2.3.3'. Não foram criados períodos próprios.",
+      "remissao_para": "auxilio-acidente",
+      "ficha_arquivo": "data/regras/2.3.4-auxilio-suplementar.md"
     },
     {
       "id": "auxilio-doenca",
@@ -628,39 +630,40 @@
       "id": "salario-maternidade",
       "codigo": "2.3.20",
       "nome": "Salário-Maternidade",
-      "status": "períodos identificados no índice",
+      "status": "regras cadastradas; aguardam conferência técnica",
       "periodos": [
         {
           "inicio": "01/02/1975",
           "fim": "05/10/1988",
           "pagina_manual": 162,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "06/10/1988",
           "fim": "27/03/1994",
           "pagina_manual": 163,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "28/03/1994",
           "fim": "28/11/1999",
           "pagina_manual": 164,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "29/11/1999",
           "fim": "06/04/2020",
           "pagina_manual": 164,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "07/04/2020",
           "fim": "open",
           "pagina_manual": 165,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         }
-      ]
+      ],
+      "ficha_arquivo": "data/regras/2.3.20-salario-maternidade.md"
     }
   ]
 }
