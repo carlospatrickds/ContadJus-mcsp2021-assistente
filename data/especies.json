@@ -318,33 +318,34 @@
       "id": "aposentadoria-idade-rural",
       "codigo": "2.3.11",
       "nome": "Aposentadoria por Idade ao Trabalhador Rural",
-      "status": "períodos identificados no índice",
+      "status": "regras cadastradas; aguardam conferência técnica",
       "periodos": [
         {
           "inicio": "26/05/1971",
           "fim": "05/10/1988",
           "pagina_manual": 118,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "06/10/1988",
           "fim": "28/11/1999",
           "pagina_manual": 118,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "29/11/1999",
           "fim": "13/11/2019",
           "pagina_manual": 119,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "14/11/2019",
           "fim": "open",
           "pagina_manual": 120,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         }
-      ]
+      ],
+      "ficha_arquivo": "data/regras/2.3.11-aposentadoria-idade-rural.md"
     },
     {
       "id": "aposentadoria-idade-hibrida",
