@@ -537,52 +537,92 @@
       "id": "pensao-morte",
       "codigo": "2.3.18",
       "nome": "Pensão por Morte",
-      "status": "períodos identificados no índice",
+      "status": "regras cadastradas; aguardam conferência técnica",
       "periodos": [
         {
           "inicio": "05/09/1960",
           "fim": "08/08/1973",
           "pagina_manual": 155,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "09/08/1973",
           "fim": "04/10/1988",
           "pagina_manual": 156,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "05/10/1988",
           "fim": "28/04/1995",
           "pagina_manual": 157,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "29/04/1995",
           "fim": "10/12/1997",
           "pagina_manual": 158,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "11/12/1997",
           "fim": "13/11/2019",
           "pagina_manual": 158,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "14/11/2019",
           "fim": "open",
           "pagina_manual": 159,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         }
-      ]
+      ],
+      "ficha_arquivo": "data/regras/2.3.18-pensao-morte.md"
     },
     {
       "id": "auxilio-reclusao",
       "codigo": "2.3.19",
       "nome": "Auxílio-Reclusão",
-      "status": "tópico próprio; períodos a conferir",
-      "periodos": []
+      "status": "regras cadastradas por remissão aos critérios do item 2.3.18; aguardam conferência técnica",
+      "periodos": [
+        {
+          "inicio": "05/09/1960",
+          "fim": "08/08/1973",
+          "pagina_manual": "161–162",
+          "ficha_status": "cadastrada"
+        },
+        {
+          "inicio": "09/08/1973",
+          "fim": "04/10/1988",
+          "pagina_manual": "161–162",
+          "ficha_status": "cadastrada"
+        },
+        {
+          "inicio": "05/10/1988",
+          "fim": "28/04/1995",
+          "pagina_manual": "161–162",
+          "ficha_status": "cadastrada"
+        },
+        {
+          "inicio": "29/04/1995",
+          "fim": "10/12/1997",
+          "pagina_manual": "161–162",
+          "ficha_status": "cadastrada"
+        },
+        {
+          "inicio": "11/12/1997",
+          "fim": "13/11/2019",
+          "pagina_manual": "161–162",
+          "ficha_status": "cadastrada"
+        },
+        {
+          "inicio": "14/11/2019",
+          "fim": "open",
+          "pagina_manual": "161–162",
+          "ficha_status": "cadastrada"
+        }
+      ],
+      "ficha_arquivo": "data/regras/2.3.19-auxilio-reclusao.md",
+      "nota": "O manual não enumera períodos próprios: a divisão temporal da ficha segue os marcos da pensão por morte, pois o item 2.3.19 determina a aplicação dos mesmos critérios, tomando a data da prisão em lugar da data do óbito."
     },
     {
       "id": "salario-maternidade",
