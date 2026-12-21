@@ -1,0 +1,547 @@
+{
+  "fonte": "Manual de Procedimentos das Contadorias Judiciais da SJSP",
+  "escopo": {
+    "secao": "VI",
+    "item": "2",
+    "paginas": "33–167",
+    "modulos": [
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4"
+    ]
+  },
+  "observacao": "Inventário extraído do índice. A presença de um período não significa que sua ficha técnica esteja concluída ou validada. Períodos não discriminados no índice devem ser apurados no corpo do manual.",
+  "beneficios": [
+    {
+      "id": "auxilio-acidente",
+      "codigo": "2.3.3",
+      "nome": "Auxílio-Acidente Previdenciário",
+      "status": "períodos identificados no índice",
+      "periodos": [
+        {
+          "inicio": "18/09/1967",
+          "fim": "10/06/1973",
+          "pagina_manual": 83,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "11/06/1973",
+          "fim": "20/10/1976",
+          "pagina_manual": 84,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "21/10/1976",
+          "fim": "05/10/1988",
+          "pagina_manual": 85,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "06/10/1988",
+          "fim": "28/04/1995",
+          "pagina_manual": 86,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "29/04/1995",
+          "fim": "28/11/1999",
+          "pagina_manual": 87,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "29/11/1999",
+          "fim": "13/11/2019",
+          "pagina_manual": 88,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "14/11/2019",
+          "fim": "open",
+          "pagina_manual": 89,
+          "ficha_status": "pendente"
+        }
+      ]
+    },
+    {
+      "id": "auxilio-suplementar",
+      "codigo": "2.3.4",
+      "nome": "Auxílio Suplementar",
+      "status": "remissão no manual",
+      "periodos": [],
+      "nota": "O índice remete ao item 2.3.3. Conferir o texto integral e preservar a remissão."
+    },
+    {
+      "id": "auxilio-doenca",
+      "codigo": "2.3.5",
+      "nome": "Auxílio-Doença",
+      "status": "remissão no manual",
+      "periodos": [],
+      "nota": "O índice remete ao item 2.3.6. Conferir o texto integral e preservar a remissão."
+    },
+    {
+      "id": "auxilio-incapacidade-temporaria",
+      "codigo": "2.3.6",
+      "nome": "Auxílio por Incapacidade Temporária",
+      "status": "períodos identificados no índice",
+      "periodos": [
+        {
+          "inicio": "05/09/1960",
+          "fim": "10/06/1973",
+          "pagina_manual": 91,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "11/06/1973",
+          "fim": "05/10/1988",
+          "pagina_manual": 92,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "06/10/1988",
+          "fim": "28/04/1995",
+          "pagina_manual": 94,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "29/04/1995",
+          "fim": "28/11/1999",
+          "pagina_manual": 95,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "29/11/1999",
+          "fim": "13/11/2019",
+          "pagina_manual": 96,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "14/11/2019",
+          "fim": "open",
+          "pagina_manual": 97,
+          "ficha_status": "pendente"
+        }
+      ]
+    },
+    {
+      "id": "aposentadoria-invalidez",
+      "codigo": "2.3.7",
+      "nome": "Aposentadoria por Invalidez",
+      "status": "tópico próprio; períodos a conferir",
+      "periodos": []
+    },
+    {
+      "id": "aposentadoria-incapacidade-permanente",
+      "codigo": "2.3.8",
+      "nome": "Aposentadoria por Incapacidade Permanente",
+      "status": "períodos identificados no índice",
+      "periodos": [
+        {
+          "inicio": "05/09/1960",
+          "fim": "10/06/1973",
+          "pagina_manual": 99,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "11/06/1973",
+          "fim": "05/10/1988",
+          "pagina_manual": 100,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "06/10/1988",
+          "fim": "28/04/1995",
+          "pagina_manual": 102,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "29/04/1995",
+          "fim": "28/11/1999",
+          "pagina_manual": 103,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "29/11/1999",
+          "fim": "13/11/2019",
+          "pagina_manual": 104,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "14/11/2019",
+          "fim": "open",
+          "pagina_manual": 105,
+          "ficha_status": "pendente"
+        }
+      ]
+    },
+    {
+      "id": "aposentadoria-velhice",
+      "codigo": "2.3.9",
+      "nome": "Aposentadoria por Velhice",
+      "status": "tópico próprio; períodos a conferir",
+      "periodos": []
+    },
+    {
+      "id": "aposentadoria-idade",
+      "codigo": "2.3.10",
+      "nome": "Aposentadoria por Idade",
+      "status": "períodos identificados no índice",
+      "periodos": [
+        {
+          "inicio": "05/09/1960",
+          "fim": "28/07/1969",
+          "pagina_manual": 107,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "29/07/1969",
+          "fim": "10/06/1973",
+          "pagina_manual": 108,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "11/06/1973",
+          "fim": "30/06/1975",
+          "pagina_manual": 109,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "01/07/1975",
+          "fim": "05/10/1988",
+          "pagina_manual": 110,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "06/10/1988",
+          "fim": "28/11/1999",
+          "pagina_manual": 112,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "29/11/1999",
+          "fim": "13/11/2019",
+          "pagina_manual": 113,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "14/11/2019",
+          "fim": "open",
+          "pagina_manual": 115,
+          "ficha_status": "pendente"
+        }
+      ]
+    },
+    {
+      "id": "aposentadoria-idade-rural",
+      "codigo": "2.3.11",
+      "nome": "Aposentadoria por Idade ao Trabalhador Rural",
+      "status": "períodos identificados no índice",
+      "periodos": [
+        {
+          "inicio": "26/05/1971",
+          "fim": "05/10/1988",
+          "pagina_manual": 118,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "06/10/1988",
+          "fim": "28/11/1999",
+          "pagina_manual": 118,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "29/11/1999",
+          "fim": "13/11/2019",
+          "pagina_manual": 119,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "14/11/2019",
+          "fim": "open",
+          "pagina_manual": 120,
+          "ficha_status": "pendente"
+        }
+      ]
+    },
+    {
+      "id": "aposentadoria-idade-hibrida",
+      "codigo": "2.3.12",
+      "nome": "Aposentadoria por Idade Híbrida",
+      "status": "períodos identificados no índice",
+      "periodos": [
+        {
+          "inicio": "23/06/2008",
+          "fim": "13/11/2019",
+          "pagina_manual": 121,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "14/11/2019",
+          "fim": "open",
+          "pagina_manual": 122,
+          "ficha_status": "pendente"
+        }
+      ]
+    },
+    {
+      "id": "aposentadoria-tempo-servico",
+      "codigo": "2.3.13",
+      "nome": "Aposentadoria por Tempo de Serviço",
+      "status": "tópico próprio; períodos a conferir",
+      "periodos": []
+    },
+    {
+      "id": "aposentadoria-tempo-contribuicao",
+      "codigo": "2.3.14",
+      "nome": "Aposentadoria por Tempo de Contribuição",
+      "status": "períodos identificados no índice",
+      "periodos": [
+        {
+          "inicio": "05/09/1960",
+          "fim": "28/07/1969",
+          "pagina_manual": 123,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "29/07/1969",
+          "fim": "10/06/1973",
+          "pagina_manual": 124,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "11/06/1973",
+          "fim": "30/06/1975",
+          "pagina_manual": 125,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "01/07/1975",
+          "fim": "05/10/1988",
+          "pagina_manual": 127,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "06/10/1988",
+          "fim": "16/12/1998",
+          "pagina_manual": 128,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "17/12/1998",
+          "fim": "28/11/1999",
+          "pagina_manual": 129,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "29/11/1999",
+          "fim": "13/11/2019",
+          "pagina_manual": 131,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "14/11/2019",
+          "fim": "open",
+          "pagina_manual": 134,
+          "ficha_status": "pendente"
+        }
+      ]
+    },
+    {
+      "id": "aposentadoria-programada",
+      "codigo": "2.3.15",
+      "nome": "Aposentadoria Programada",
+      "status": "períodos identificados no índice",
+      "periodos": [
+        {
+          "inicio": "14/11/2019",
+          "fim": "open",
+          "pagina_manual": 136,
+          "ficha_status": "pendente"
+        }
+      ]
+    },
+    {
+      "id": "aposentadoria-professor",
+      "codigo": "2.3.16",
+      "nome": "Aposentadoria de Professor",
+      "status": "períodos identificados no índice",
+      "periodos": [
+        {
+          "inicio": "30/06/1981",
+          "fim": "05/10/1988",
+          "pagina_manual": 138,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "06/10/1988",
+          "fim": "16/12/1998",
+          "pagina_manual": 139,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "17/12/1998",
+          "fim": "28/11/1999",
+          "pagina_manual": 140,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "29/11/1999",
+          "fim": "13/11/2019",
+          "pagina_manual": 141,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "14/11/2019",
+          "fim": "open",
+          "pagina_manual": 143,
+          "ficha_status": "pendente"
+        }
+      ]
+    },
+    {
+      "id": "aposentadoria-especial",
+      "codigo": "2.3.17",
+      "nome": "Aposentadoria Especial",
+      "status": "períodos identificados no índice",
+      "periodos": [
+        {
+          "inicio": "05/09/1960",
+          "fim": "28/07/1969",
+          "pagina_manual": 145,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "29/07/1969",
+          "fim": "10/06/1973",
+          "pagina_manual": 146,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "11/06/1973",
+          "fim": "30/06/1975",
+          "pagina_manual": 147,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "01/07/1975",
+          "fim": "05/10/1988",
+          "pagina_manual": 148,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "06/10/1988",
+          "fim": "28/04/1995",
+          "pagina_manual": 150,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "29/04/1995",
+          "fim": "28/11/1999",
+          "pagina_manual": 151,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "29/11/1999",
+          "fim": "13/11/2019",
+          "pagina_manual": 152,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "14/11/2019",
+          "fim": "open",
+          "pagina_manual": 153,
+          "ficha_status": "pendente"
+        }
+      ]
+    },
+    {
+      "id": "pensao-morte",
+      "codigo": "2.3.18",
+      "nome": "Pensão por Morte",
+      "status": "períodos identificados no índice",
+      "periodos": [
+        {
+          "inicio": "05/09/1960",
+          "fim": "08/08/1973",
+          "pagina_manual": 155,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "09/08/1973",
+          "fim": "04/10/1988",
+          "pagina_manual": 156,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "05/10/1988",
+          "fim": "28/04/1995",
+          "pagina_manual": 157,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "29/04/1995",
+          "fim": "10/12/1997",
+          "pagina_manual": 158,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "11/12/1997",
+          "fim": "13/11/2019",
+          "pagina_manual": 158,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "14/11/2019",
+          "fim": "open",
+          "pagina_manual": 159,
+          "ficha_status": "pendente"
+        }
+      ]
+    },
+    {
+      "id": "auxilio-reclusao",
+      "codigo": "2.3.19",
+      "nome": "Auxílio-Reclusão",
+      "status": "tópico próprio; períodos a conferir",
+      "periodos": []
+    },
+    {
+      "id": "salario-maternidade",
+      "codigo": "2.3.20",
+      "nome": "Salário-Maternidade",
+      "status": "períodos identificados no índice",
+      "periodos": [
+        {
+          "inicio": "01/02/1975",
+          "fim": "05/10/1988",
+          "pagina_manual": 162,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "06/10/1988",
+          "fim": "27/03/1994",
+          "pagina_manual": 163,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "28/03/1994",
+          "fim": "28/11/1999",
+          "pagina_manual": 164,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "29/11/1999",
+          "fim": "06/04/2020",
+          "pagina_manual": 164,
+          "ficha_status": "pendente"
+        },
+        {
+          "inicio": "07/04/2020",
+          "fim": "open",
+          "pagina_manual": 165,
+          "ficha_status": "pendente"
+        }
+      ]
+    }
+  ]
+}
