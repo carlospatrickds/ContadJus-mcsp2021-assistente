@@ -371,8 +371,10 @@
       "id": "aposentadoria-tempo-servico",
       "codigo": "2.3.13",
       "nome": "Aposentadoria por Tempo de Serviço",
-      "status": "tópico próprio; períodos a conferir",
-      "periodos": []
+      "status": "remissão cadastrada para o item 2.3.14",
+      "periodos": [],
+      "remissao_para": "aposentadoria-tempo-contribuicao",
+      "ficha_arquivo": "data/regras/2.3.13-aposentadoria-tempo-servico.md"
     },
     {
       "id": "aposentadoria-tempo-contribuicao",
