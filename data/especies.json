@@ -426,53 +426,55 @@
       "id": "aposentadoria-programada",
       "codigo": "2.3.15",
       "nome": "Aposentadoria Programada",
-      "status": "períodos identificados no índice",
+      "status": "regras cadastradas; aguardam conferência técnica",
       "periodos": [
         {
           "inicio": "14/11/2019",
           "fim": "open",
-          "pagina_manual": 136,
-          "ficha_status": "pendente"
+          "pagina_manual": "136–137",
+          "ficha_status": "cadastrada"
         }
-      ]
+      ],
+      "ficha_arquivo": "data/regras/2.3.15-aposentadoria-programada.md"
     },
     {
       "id": "aposentadoria-professor",
       "codigo": "2.3.16",
       "nome": "Aposentadoria de Professor",
-      "status": "períodos identificados no índice",
+      "status": "regras cadastradas; aguardam conferência técnica",
       "periodos": [
         {
           "inicio": "30/06/1981",
           "fim": "05/10/1988",
-          "pagina_manual": 138,
-          "ficha_status": "pendente"
+          "pagina_manual": "138–139",
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "06/10/1988",
           "fim": "16/12/1998",
-          "pagina_manual": 139,
-          "ficha_status": "pendente"
+          "pagina_manual": "139–140",
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "17/12/1998",
           "fim": "28/11/1999",
-          "pagina_manual": 140,
-          "ficha_status": "pendente"
+          "pagina_manual": "140–141",
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "29/11/1999",
           "fim": "13/11/2019",
-          "pagina_manual": 141,
-          "ficha_status": "pendente"
+          "pagina_manual": "141–143",
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "14/11/2019",
           "fim": "open",
-          "pagina_manual": 143,
-          "ficha_status": "pendente"
+          "pagina_manual": "143–144",
+          "ficha_status": "cadastrada"
         }
-      ]
+      ],
+      "ficha_arquivo": "data/regras/2.3.16-aposentadoria-professor.md"
     },
     {
       "id": "aposentadoria-especial",
