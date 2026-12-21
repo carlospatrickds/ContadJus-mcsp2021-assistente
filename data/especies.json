@@ -165,8 +165,47 @@
       "id": "aposentadoria-invalidez",
       "codigo": "2.3.7",
       "nome": "Aposentadoria por Invalidez",
-      "status": "tópico próprio; períodos a conferir",
-      "periodos": []
+      "status": "regras cadastradas por remissão ao item 2.3.8",
+      "periodos": [
+        {
+          "inicio": "05/09/1960",
+          "fim": "10/06/1973",
+          "pagina_manual": "99–100",
+          "ficha_status": "cadastrada"
+        },
+        {
+          "inicio": "11/06/1973",
+          "fim": "05/10/1988",
+          "pagina_manual": "100–102",
+          "ficha_status": "cadastrada"
+        },
+        {
+          "inicio": "06/10/1988",
+          "fim": "28/04/1995",
+          "pagina_manual": "102–103",
+          "ficha_status": "cadastrada"
+        },
+        {
+          "inicio": "29/04/1995",
+          "fim": "28/11/1999",
+          "pagina_manual": "103–104",
+          "ficha_status": "cadastrada"
+        },
+        {
+          "inicio": "29/11/1999",
+          "fim": "13/11/2019",
+          "pagina_manual": "104–105",
+          "ficha_status": "cadastrada"
+        },
+        {
+          "inicio": "14/11/2019",
+          "fim": "open",
+          "pagina_manual": "105–106",
+          "ficha_status": "cadastrada"
+        }
+      ],
+      "ficha_arquivo": "data/regras/2.3.7-aposentadoria-invalidez.md",
+      "nota": "O item 2.3.7 remete expressamente ao item 2.3.8. Critérios extraídos da seção Aposentadoria por Incapacidade Permanente."
     },
     {
       "id": "aposentadoria-incapacidade-permanente",
