@@ -61,7 +61,8 @@
           "pagina_manual": 89,
           "ficha_status": "cadastrada"
         }
-      ]
+      ],
+      "ficha_arquivo": "data/regras/2.3.3-auxilio-acidente.md"
     },
     {
       "id": "auxilio-suplementar",
