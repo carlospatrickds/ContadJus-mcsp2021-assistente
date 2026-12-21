@@ -23,43 +23,43 @@
           "inicio": "18/09/1967",
           "fim": "10/06/1973",
           "pagina_manual": 83,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "11/06/1973",
           "fim": "20/10/1976",
           "pagina_manual": 84,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "21/10/1976",
           "fim": "05/10/1988",
           "pagina_manual": 85,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "06/10/1988",
           "fim": "28/04/1995",
           "pagina_manual": 86,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "29/04/1995",
           "fim": "28/11/1999",
           "pagina_manual": 87,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "29/11/1999",
           "fim": "13/11/2019",
           "pagina_manual": 88,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "14/11/2019",
           "fim": "open",
           "pagina_manual": 89,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         }
       ]
     },
