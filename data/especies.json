@@ -267,51 +267,52 @@
       "id": "aposentadoria-idade",
       "codigo": "2.3.10",
       "nome": "Aposentadoria por Idade",
-      "status": "períodos identificados no índice",
+      "status": "regras cadastradas; aguardam conferência técnica",
       "periodos": [
         {
           "inicio": "05/09/1960",
           "fim": "28/07/1969",
           "pagina_manual": 107,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "29/07/1969",
           "fim": "10/06/1973",
           "pagina_manual": 108,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "11/06/1973",
           "fim": "30/06/1975",
           "pagina_manual": 109,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "01/07/1975",
           "fim": "05/10/1988",
           "pagina_manual": 110,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "06/10/1988",
           "fim": "28/11/1999",
           "pagina_manual": 112,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "29/11/1999",
           "fim": "13/11/2019",
           "pagina_manual": 113,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         },
         {
           "inicio": "14/11/2019",
           "fim": "open",
           "pagina_manual": 115,
-          "ficha_status": "pendente"
+          "ficha_status": "cadastrada"
         }
-      ]
+      ],
+      "ficha_arquivo": "data/regras/2.3.10-aposentadoria-idade.md"
     },
     {
       "id": "aposentadoria-idade-rural",
