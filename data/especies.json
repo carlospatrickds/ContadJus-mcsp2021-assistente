@@ -351,21 +351,10 @@
       "id": "aposentadoria-idade-hibrida",
       "codigo": "2.3.12",
       "nome": "Aposentadoria por Idade Híbrida",
-      "status": "períodos identificados no índice",
-      "periodos": [
-        {
-          "inicio": "23/06/2008",
-          "fim": "13/11/2019",
-          "pagina_manual": 121,
-          "ficha_status": "pendente"
-        },
-        {
-          "inicio": "14/11/2019",
-          "fim": "open",
-          "pagina_manual": 122,
-          "ficha_status": "pendente"
-        }
-      ]
+      "status": "remissões cadastradas para os itens 2.3.10.7 e 2.3.10.8",
+      "periodos": [],
+      "remissao_para": "aposentadoria-idade",
+      "ficha_arquivo": "data/regras/2.3.12-aposentadoria-idade-hibrida.md"
     },
     {
       "id": "aposentadoria-tempo-servico",
